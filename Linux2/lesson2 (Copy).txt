@@ -1,0 +1,66 @@
+vboxuser@ubuntu26:~/Linux2/taskLinux$ mkdir task2
+vboxuser@ubuntu26:~/Linux2/taskLinux$ cd task2
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2$ mkdir 'work' 'ready' 'backup'
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2$ touch 'plan.txt' 'draft.txt'
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2$ rm 'plan.txt' 'draft.txt'
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2$ cd work
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/work$ touch 'plan.txt' 'draft.txt'
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/work$ nano 'plan.txt'
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/work$ sort 'plan.txt'
+Biology
+English
+informatics
+Math
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/work$ cp 'plan.txt'
+cp: missing destination file operand after 'plan.txt'
+Try 'cp --help' for more information.
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/work$ cp 'plan.txt' 'backup'
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/work$ rm backup
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/work$ cp 'plan.txt' ~ /Linux2/taskLinux/task2/backup
+cp: target '/Linux2/taskLinux/task2/backup': No such file or directory
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/work$ cp 'plan.txt' ~ /Linux2/taskLinux/task2/backup
+cp: target '/Linux2/taskLinux/task2/backup': No such file or directory
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/work$ cp 'plan.txt' ~ /Linux2/taskLinux/task2/backup
+cp: target '/Linux2/taskLinux/task2/backup': No such file or directory
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/work$ cp plan.txt ../backup/
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/work$ ls ../backup
+plan.txt
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/work$ cp 'plan.txt' ~ /Linux2/taskLinux/task2/backup
+cp: target '/Linux2/taskLinux/task2/backup': No such file or directory
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/work$ cp'plan.txt'~/Linux2/taskLinux/task2/backup
+bash: cpplan.txt~/Linux2/taskLinux/task2/backup: No such file or directory
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/work$ cp 'plan.txt' ~/Linux2/taskLinux/task2/backup
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/work$ mv 'plan.txt' 'week1.txt'
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/work$ nano 'week1.txt'
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/work$ mv 'week1.txt' ~/Linux2/taskLinux/task2/ready
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/work$ rm draft.txt
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/work$ ls
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/work$ cd ..
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2$ rmdir work
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2$ ls
+backup  ready
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2$ cd ready
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/ready$ ls
+week1.txt
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/ready$ cd ..
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2$ cd backup
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/backup$ ls
+plan.txt
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/backup$ sort plan.txt
+Biology
+English
+informatics
+Math
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/backup$ cd ..
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2$ cd ready
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/ready$ sort plan.txt
+sort: cannot read: plan.txt: No such file or directory
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/ready$ sort week1.txt
+Biology
+English
+informatics
+Math
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2/ready$ cd ..
+vboxuser@ubuntu26:~/Linux2/taskLinux/task2$ 
+
+

@@ -1,0 +1,31 @@
+vboxuser@ubuntu26:~/Linux2$ mkdir taskLinux
+vboxuser@ubuntu26:~/Linux2$ cd taskLinux
+vboxuser@ubuntu26:~/Linux2/taskLinux$ mkdir task1
+vboxuser@ubuntu26:~/Linux2/taskLinux$ mkdirlessons
+mkdirlessons: command not found
+vboxuser@ubuntu26:~/Linux2/taskLinux$ mkdir lessons
+vboxuser@ubuntu26:~/Linux2/taskLinux$ rm lessons
+rm: cannot remove 'lessons': Is a directory
+vboxuser@ubuntu26:~/Linux2/taskLinux$ rmdir lessons
+vboxuser@ubuntu26:~/Linux2/taskLinux$ cd task1
+vboxuser@ubuntu26:~/Linux2/taskLinux/task1$ mkdir lessons
+vboxuser@ubuntu26:~/Linux2/taskLinux/task1$ mkdir exercises
+vboxuser@ubuntu26:~/Linux2/taskLinux/task1$ mkdir temp
+vboxuser@ubuntu26:~/Linux2/taskLinux/task1$ ls
+exercises  lessons  temp
+vboxuser@ubuntu26:~/Linux2/taskLinux/task1/lessons$ touch "lesson1.txt" "lesson2.txt"
+vboxuser@ubuntu26:~/Linux2/taskLinux/task1/lessons$ cd ..
+vboxuser@ubuntu26:~/Linux2/taskLinux/task1$ cd exercises
+vboxuser@ubuntu26:~/Linux2/taskLinux/task1/exercises$ touch 'exercise1.txt' 'exercise2.txt' 'draft.txt'
+vboxuser@ubuntu26:~/Linux2/taskLinux/task1/exercises$ ls
+draft.txt  exercise1.txt  exercise2.txt
+vboxuser@ubuntu26:~/Linux2/taskLinux/task1/exercises$ rm 'draft.txt'
+vboxuser@ubuntu26:~/Linux2/taskLinux/task1/exercises$ ls
+exercise1.txt  exercise2.txt
+vboxuser@ubuntu26:~/Linux2/taskLinux/task1/exercises$ cd ..
+vboxuser@ubuntu26:~/Linux2/taskLinux/task1$ rmdir temp
+vboxuser@ubuntu26:~/Linux2/taskLinux/task1$ ls
+exercises  lessons
+vboxuser@ubuntu26:~/Linux2/taskLinux/task1$ cd ..
+vboxuser@ubuntu26:~/Linux2/taskLinux$ 
+
